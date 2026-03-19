@@ -1,0 +1,82 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+
+  - name: "home"
+    label: "Home Page"
+    files:
+      - label: "Home Page Content"
+        name: "home"
+        file: "_data/home.json"
+        fields:
+          - { label: "Hero Heading", name: "hero_heading", widget: "string", default: "The soul of the tomato, distilled." }
+          - { label: "Hero Subtext", name: "hero_subtext", widget: "text", default: "Tama is a 100% natural powdered tomato sauce — no fillers, no preservatives." }
+          - { label: "Stat 1 Number", name: "stat1_num", widget: "string", default: "100%" }
+          - { label: "Stat 1 Text", name: "stat1_text", widget: "string", default: "Real tomatoes. No fillers, no artificial anything." }
+          - { label: "Stat 2 Number", name: "stat2_num", widget: "string", default: "30s" }
+          - { label: "Stat 2 Text", name: "stat2_text", widget: "string", default: "Stir into water — sauce ready before the pan heats." }
+          - { label: "Stat 3 Number", name: "stat3_num", widget: "string", default: "6 mo" }
+          - { label: "Stat 3 Text", name: "stat3_text", widget: "string", default: "Shelf stable. No fridge. Zero waste by design." }
+          - { label: "Bottom Section Heading", name: "bottom_heading", widget: "string", default: "Built for the modern Indian kitchen." }
+          - { label: "Bottom Section Text", name: "bottom_text", widget: "text" }
+
+  - name: "about"
+    label: "About Page"
+    files:
+      - label: "About Page Content"
+        name: "about"
+        file: "_data/about.json"
+        fields:
+          - { label: "Main Heading", name: "heading", widget: "string", default: "Born from a frustration every Indian kitchen knows." }
+          - { label: "Paragraph 1", name: "para1", widget: "text" }
+          - { label: "Paragraph 2", name: "para2", widget: "text" }
+          - { label: "Paragraph 3", name: "para3", widget: "text" }
+          - { label: "Pull Quote", name: "quote", widget: "string", default: "Great taste shouldn't cost you an hour in the kitchen." }
+          - label: "Team Members"
+            name: "team"
+            widget: "list"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Role", name: "role", widget: "string" }
+              - { label: "Bio", name: "bio", widget: "text" }
+              - { label: "Photo", name: "photo", widget: "image", required: false }
+
+  - name: "product"
+    label: "Product Page"
+    files:
+      - label: "Product Page Content"
+        name: "product"
+        file: "_data/product.json"
+        fields:
+          - { label: "Product Name", name: "name", widget: "string", default: "Tama Powder" }
+          - { label: "Tagline", name: "tagline", widget: "string", default: "One ingredient. Infinite dishes." }
+          - { label: "Description", name: "description", widget: "text" }
+          - { label: "Product Image", name: "image", widget: "image", required: false }
+          - label: "Tags"
+            name: "tags"
+            widget: "list"
+            field: { label: "Tag", name: "tag", widget: "string" }
+          - label: "How It Works Steps"
+            name: "steps"
+            widget: "list"
+            fields:
+              - { label: "Step Title", name: "title", widget: "string" }
+              - { label: "Step Description", name: "desc", widget: "text" }
+
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - label: "General Settings"
+        name: "settings"
+        file: "_data/settings.json"
+        fields:
+          - { label: "Brand Name", name: "brand_name", widget: "string", default: "Tama" }
+          - { label: "Tagline", name: "tagline", widget: "string", default: "Pure tomato, pure taste" }
+          - { label: "Contact Email", name: "email", widget: "string", default: "hello@tama.in" }
+          - { label: "Instagram Handle", name: "instagram", widget: "string", default: "@tamafoods" }
+          - { label: "Footer Copyright Text", name: "footer", widget: "string", default: "© 2025 Tama Foods · All rights reserved" }
